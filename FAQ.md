@@ -1,3 +1,7 @@
+## How does authentication work?
+
+We use the Authentication of Checkmk's REST API, so you can use your Checkmk credentials.
+
 ## I don't get notifications on Android?
 
 Visit [dontkillmyapp.com](https://dontkillmyapp.com/) and follow the instructions there for the App "LetsCheck".

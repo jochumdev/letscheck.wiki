@@ -16,4 +16,4 @@ Not yet, while it would work I need a Apple Developer license.
 
 ## I need a feature or have ideas, where to post them?
 
-Either on [Github issues](https://github.com/jochumdev/letscheck/issues) or in the [forums](https://forum.checkmk.com/t/letscheck-a-checkmk-client-for-many-platforms/52088)
+Either on [Github issues](https://github.com/jochumdev/letscheck/issues) or in the [forums](https://forum.checkmk.com/t/letscheck-a-checkmk-client-for-many-platforms/52088).

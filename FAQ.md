@@ -1,6 +1,6 @@
 ## How does authentication work?
 
-We use the Authentication of Checkmk's REST API, so you can use your Checkmk credentials.
+We use the Authentication of Checkmk's REST API, so you can use your Checkmk credentials, LetsCheck only allows HTTPS connections.
 
 ## I don't get notifications on Android?
 

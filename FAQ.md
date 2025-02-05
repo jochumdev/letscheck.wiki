@@ -8,7 +8,7 @@ Visit [dontkillmyapp.com](https://dontkillmyapp.com/) and follow the instruction
 
 ## My unencrypted HTTP connection doesn't work on Android?
 
-HTTP connections dont work atm. not sure we ever gonna enable them.
+We don't allow unencrypted connections.
 
 ## Is lql-api required for this to work?
 

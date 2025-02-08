@@ -1,14 +1,10 @@
 ## How does authentication work?
 
-We use the Authentication of Checkmk's REST API, so you can use your Checkmk credentials, LetsCheck only allows HTTPS connections.
+We use the Authentication of Checkmk's REST API, so you can use your Checkmk credential. LetsCheck allow HTTP connections, you need to make sure to use HTTP only in WLAN mode.
 
 ## I don't get notifications on Android?
 
 Visit [dontkillmyapp.com](https://dontkillmyapp.com/) and follow the instructions there for the App "LetsCheck".
-
-## My unencrypted HTTP connection doesn't work on Android?
-
-We don't allow unencrypted connections.
 
 ## Is lql-api required for this to work?
 
